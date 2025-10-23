@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gerador de Planos de Aula</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Gerador de Planos de Aula</h1>
+    <form id="planForm">
+      <div class="grid">
+        <label>Tema
+          <input name="tema" required minlength="3" placeholder="Ex: Frações no cotidiano" />
+        </label>
+        <label>Disciplina
+          <input name="disciplina" required placeholder="Ex: Matemática" />
+        </label>
+        <label>Faixa etária
+          <input name="faixaEtaria" required placeholder="Ex: 9-10 anos" />
+        </label>
+        <label>Ano/Série
+          <input name="anoSerie" required placeholder="Ex: 4º ano" />
+        </label>
+        <label>Duração (min)
+          <input name="duracaoMin" type="number" min="10" max="300" required placeholder="60" />
+        </label>
+      </div>
+      <label>Habilidades BNCC (opcional)
+        <textarea name="habilidadesBNCC" rows="2" placeholder="Ex: EF04MA07 ..."></textarea>
+      </label>
+      <label>Objetivos específicos (opcional)
+        <textarea name="objetivosEspecificos" rows="2" placeholder="O aluno será capaz de..."></textarea>
+      </label>
+      <button type="submit">Gerar plano</button>
+    </form>
+
+    <section id="result" class="result hidden">
+      <h2>Plano Gerado</h2>
+      
+
+      <div id="pretty"></div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
